@@ -1,0 +1,32 @@
+# Code Owners for Mergington High Extra-Curricular Activities Website
+# These people will be automatically requested for review when someone opens a pull request that touches files they own.
+
+# Global owners - project maintainers who oversee everything
+* @2022x126
+
+# Backend code - Python application logic and database
+*.py @2022x126
+app/ @2022x126
+
+# Frontend - user interface and styling
+*.html @2022x126
+*.css @2022x126
+*.js @2022x126
+templates/ @2022x126
+static/ @2022x126
+
+# Club activity data and content
+data/ @2022x126
+activities/ @2022x126
+
+# Documentation - guides and information for contributors
+*.md @2022x126
+docs/ @2022x126
+README.md @2022x126
+CONTRIBUTING.md @2022x126
+
+# Configuration and deployment
+*.yml @2022x126
+*.yaml @2022x126
+requirements.txt @2022x126
+.github/ @2022x126
